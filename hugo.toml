@@ -1,0 +1,25 @@
+baseURL = 'https://example.org/'
+languageCode = 'en-us'
+title = 'Hugo-WebSite'
+theme = 'PaperMod'
+
+[params]
+  ShowToc = true
+
+[[menu.main]]
+  identifier = "home"   # 唯一标识符
+  name = "首页"         # 菜单显示的文字
+  url = "/"             # 链接地址
+  weight = 10           # 权重，数值越小越靠前
+
+[[menu.main]]
+  identifier = "posts"
+  name = "所有文章"
+  url = "/posts/"
+  weight = 20
+
+[[menu.main]]
+  identifier = "about"
+  name = "关于我"
+  url = "/about/"
+  weight = 30
